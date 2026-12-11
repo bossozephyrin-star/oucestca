@@ -1,0 +1,17 @@
+{
+  "name": "site-de-recherche-video",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Colle un lien TikTok, obtiens le lieu probable de la vidéo.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0"
+  }
+}

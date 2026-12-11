@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OùCestça · Trouve le lieu d'une vidéo TikTok</title>
+  <meta name="description" content="Colle le lien d'une vidéo TikTok et découvre où elle a été tournée : restaurant, boutique ou lieu.">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <p class="eyebrow">Prototype · TikTok</p>
+      <h1>Tu as vu un endroit dans une vidéo&nbsp;?<br><span>On te dit où c'est.</span></h1>
+      <p class="lead">Colle le lien d'une vidéo TikTok. On lit la légende, on repère les indices et on cherche le lieu sur la carte.</p>
+    </header>
+
+    <form id="search-form" class="search" autocomplete="off">
+      <label for="url" class="sr-only">Lien de la vidéo TikTok</label>
+      <input id="url" name="url" type="url" inputmode="url" required
+             placeholder="https://www.tiktok.com/@compte/video/…">
+      <button id="submit" type="submit">Rechercher</button>
+    </form>
+    <p class="hint">Exemple : un lien copié depuis le bouton « Partager » de TikTok.</p>
+
+    <section id="result" class="result" aria-live="polite" hidden></section>
+
+    <footer class="footer">
+      Résultats approximatifs, calculés à partir des informations publiques de la vidéo.
+      Données cartographiques © contributeurs OpenStreetMap.
+    </footer>
+  </main>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>
