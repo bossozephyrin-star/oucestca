@@ -1,5 +1,5 @@
 // GET /api/search?url=<lien TikTok>
-// Works as a Vercel serverless function and is reused by server.js in local dev.
+// Works as a Vercel serverless function and is reused by dev-server.js in local dev.
 
 import { analyzeVideo } from "../lib/analyze.js";
 import { UserError } from "../lib/tiktok.js";
