@@ -1,4 +1,4 @@
-# OùCestça — trouver le lieu d'une vidéo TikTok (V0)
+# C'est où ? — trouver le lieu d'une vidéo TikTok (V0)
 
 Colle le lien d'une vidéo TikTok : le site lit la légende, repère les indices de lieu
 et cherche le lieu sur OpenStreetMap. Il affiche le lieu probable, un niveau de
